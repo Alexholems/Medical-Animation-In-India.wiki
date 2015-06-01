@@ -1,4 +1,4 @@
-Medical Animation in India: Gaining popularity
+# Medical Animation in India: Gaining popularity
 
 Medical Professionals all over the world have found a magic wand in the form of Medical Animation. In fact, more and more global pharmaceutical companies, clinical research sponsors and healthcare systems are outsourcing their communication needs to Medical Animation Studios in India.
 
